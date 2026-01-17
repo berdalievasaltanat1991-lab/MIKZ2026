@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Information | MI KZ</title>
+    <style>
+        :root {
+            --accent: #39ff14;
+            --bg: #050505;
+            --card: #0d0d0d;
+            --text: #e0e0e0;
+            --border: #222;
+            --error: #ff3e3e;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.8;
+        }
+
+        header {
+            background: #000;
+            padding: 25px 0;
+            text-align: center;
+            border-bottom: 2px solid var(--border);
+        }
+
+        .logo { font-size: 3rem; font-weight: 900; color: #fff; letter-spacing: -2px; }
+        .logo span { color: var(--accent); }
+        .subtitle { font-size: 0.9rem; color: #666; text-transform: uppercase; letter-spacing: 5px; margin-top: 5px; }
+
+        nav {
+            background: rgba(0, 0, 0, 0.95);
+            border-bottom: 2px solid var(--accent);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .nav-btn {
+            cursor: pointer;
+            background: #111;
+            border: 1px solid var(--border);
+            padding: 12px 30px;
+            color: #888;
+            font-weight: bold;
+            transition: 0.3s;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+
+        .nav-btn.active {
+            background: var(--accent);
+            color: #000;
+            border-color: var(--accent);
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.4);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .page { display: none; }
+        .page.active { display: block; }
+
+        .content-card {
+            background: var(--card);
+            padding: 50px;
+            border: 1px solid var(--border);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+            border-radius: 4px;
+        }
+
+        h1 { color: var(--accent); font-size: 2.2rem; margin-bottom: 30px; border-left: 10px solid var(--accent); padding-left: 20px; }
+        p { margin-bottom: 25px; text-align: justify; font-size: 1.2rem; color: #ccc; }
+        b { color: var(--accent); }
+
+        .list-box {
+            background: #151515;
+            padding: 25px;
+            margin-bottom: 20px;
+            border: 1px solid #222;
+            border-left: 5px solid var(--accent);
+        }
+
+        .top-badge {
+            background: var(--accent);
+            color: #000;
+            padding: 2px 10px;
+            font-weight: 900;
+            font-size: 0.9rem;
+            border-radius: 3px;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        .truth-box {
+            background: #000;
+            padding: 30px;
+            border: 2px solid var(--error);
+            margin-top: 20px;
+        }
+
+        .truth-header { color: var(--error); font-weight: 900; display: block; margin-bottom: 15px; font-size: 1.5rem; text-transform: uppercase; }
+
+        footer { text-align: center; padding: 60px 0; color: #333; font-size: 12px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">MI<span>KZ</span></div>
+        <div class="subtitle">Minecraft Information</div>
+    </header>
+
+    <nav>
+        <div class="nav-container">
+            <button class="nav-btn active" onclick="showPage('p1', this)">ТАРИХ</button>
+            <button class="nav-btn" onclick="showPage('p2', this)">БЛОГЕРЛЕР</button>
+            <button class="nav-btn" onclick="showPage('p5', this)">ЛАУНЧЕРЛЕР</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <div id="p1" class="page active">
+            <div class="content-card">
+                <h1>MINECRAFT-ТЫҢ ШЫҒУ ТАРИХЫ</h1>
+                <p>Minecraft тарихы — бұл жай ғана код емес, бұл адамзаттың цифрлық шығармашылыққа деген құштарлығының көрінісі. Барлығы 2009 жылдың мамырында басталды. <b>Маркус "Notch" Перссон</b> есімді швед бағдарламашысы Infiniminer және Dwarf Fortress сияқты ойындардан шабыт алып, бір демалыс күндері "Cave Game" прототипін жасап шықты. Бұл ойынның алғашқы нұсқаларында тек шөп пен тас қана болды, ал әлем шектеулі еді. Notch ойынның әлеуетін бірден байқап, оны дамытуға бар күшін салды.</p>
+                <p>2010 жылы ойын "Indev" және "Infdev" кезеңдерінен өтті. Дәл осы уақытта әлем шексіздікке ие болды. Notch Mojang компаниясын құрып, ойынды әлемдік деңгейге шығаруды мақсат етті. Ол ойыншылардың кері байланысына ерекше мән берді, бұл Minecraft-тың халықтық ойынға айналуына себеп болды. 2011 жылы 1.0 ресми нұсқасы шығып, Эндер Айдаһары қосылды. Бұл ойынның логикалық соңы болғанымен, ойыншылар үшін бұл тек шексіз мүмкіндіктердің бастамасы еді. 2014 жылы Microsoft-тың келуімен ойын жаңа технологиялық деңгейге көтеріліп, кросс-платформалық жүйеге өтті.</p>
+                <p>Бүгінде Minecraft — бұл жай ғана ойын емес, ол бүкіл бір ұрпақтың мәдениетіне айналды. Ол шығармашылық пен еркіндік пен қиялдың символы ретінде тарих беттерінде мәңгі қалады. Minecraft-тың әрбір жаңартылуы ойынның жаңа қырларын ашып, оның өміршеңдігін дәлелдеп келеді. Бұл әлемде әрбір блок — бұл жаңа мүмкіндік пен жаңа тарих.</p>
+            </div>
+        </div>
+
+        <div id="p2" class="page">
+            <div class="content-card">
+                <h1>МАҢЫЗДЫ ТҰЛҒАЛАР (TOP 3)</h1>
+                
+                <div class="list-box">
+                    <span class="top-badge">ТОП 1</span>
+                    <h2>Technoblade</h2>
+                    <p>Майнкрафт тарихындағы ең аңыз тұлға (17M+ subs). Оның PvP өнері мен "Technoblade never dies!" ұраны бүкіл әлемге танымал. Ол ойыншылар үшін мәңгілік жеңістің символы болып қалады.</p>
+                </div>
+
+                <div class="list-box">
+                    <span class="top-badge">ТОП 2</span>
+                    <h2>Dream</h2>
+                    <p>Жаңа заманның ең ірі ютубері (31M+ subs). "Manhunt" сериясы мен спидрандары арқылы Майнкрафтқа миллиондаған жаңа ойыншыларды алып келді. Оның стратегиялық ойлау қабілеті таңғалдырады.</p>
+                </div>
+
+                <div class="list-box">
+                    <span class="top-badge">ТОП 3</span>
+                    <h2>DanTDM</h2>
+                    <p>Майнкрафттың ең көне және ең сыйлы аңыздарының бірі (28M+ subs). Оның лабораториясы мен модтарды зерттеу видеолары Майнкрафт алтын дәуірінің негізін қалады.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="p5" class="page">
+            <div class="content-card">
+                <h1>ЛАУНЧЕРЛЕР ТІЗІМІ</h1>
+                
+                <div class="list-box">
+                    <b>SKLauncher:</b> Скиндерді тегін орнатуға болатын, ең таза және жарнамасыз пираттық лаунчерлердің бірі.
+                </div>
+                <div class="list-box">
+                    <b>TLauncher:</b> Әлемдегі ең көп таралған лаунчер, қолданушылар үшін өте ыңғайлы интерфейс ұсынады.
+                </div>
+                <div class="list-box">
+                    <b>KLauncher:</b> Жылдамдығы мен тұрақтылығымен ерекшеленетін заманауи балама.
+                </div>
+
+                <div class="truth-box">
+                    <span class="truth-header">LEGACY LAUNCHER — ШЫН ТАРИХ:</span>
+                    <p><b>Turikhay</b> 2013 жылы жасаған TL Legacy — қазіргі <b>Legacy Launcher</b>. Баяғыда бұл лаунчерді бизнесмендер сатып алған болатын, бірақ Turikhay-де кодтың копиясы қалып қойды. Ол сол кодты пайдаланып, лаунчерді қайтадан жасап шықты, бірақ оның есімін <b>Legacy Launcher</b>-ге өзгертуге мәжбүр болды.</p>
+                    <p>TLauncher (бизнесмендердікі) атақты болып бірінші орынды алды, ал шын және әділ лаунчер — Legacy Launcher ұмытылды. Бұл сайттың мақсаты — осы тарихи әділдікті қалпына келтіру.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>MI KZ | Minecraft Information Kazakhstan | 2026</footer>
+
+    <script>
+        function showPage(pageId, btn) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+            btn.classList.add('active');
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
